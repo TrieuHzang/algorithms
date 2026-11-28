@@ -89,6 +89,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/TrieuHzang/algorithms/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0058-length-of-last-word](https://github.com/TrieuHzang/algorithms/tree/main/0058-length-of-last-word/) | Easy |
 | [0067-add-binary](https://github.com/TrieuHzang/algorithms/tree/main/0067-add-binary/) | Easy |
+| [0072-edit-distance](https://github.com/TrieuHzang/algorithms/tree/main/0072-edit-distance/) | Medium |
 | [0125-valid-palindrome](https://github.com/TrieuHzang/algorithms/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/TrieuHzang/algorithms/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/TrieuHzang/algorithms/tree/main/0344-reverse-string/) | Easy |
@@ -190,6 +191,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/TrieuHzang/algorithms/tree/main/0070-climbing-stairs/) | Easy |
+| [0072-edit-distance](https://github.com/TrieuHzang/algorithms/tree/main/0072-edit-distance/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
