@@ -19,6 +19,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | [0066-plus-one](https://github.com/TrieuHzang/algorithms/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/TrieuHzang/algorithms/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/TrieuHzang/algorithms/tree/main/0088-merge-sorted-array/) | Easy |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/TrieuHzang/algorithms/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0136-single-number](https://github.com/TrieuHzang/algorithms/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/TrieuHzang/algorithms/tree/main/0169-majority-element/) | Easy |
 | [0216-combination-sum-iii](https://github.com/TrieuHzang/algorithms/tree/main/0216-combination-sum-iii/) | Medium |
@@ -192,6 +193,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/TrieuHzang/algorithms/tree/main/0070-climbing-stairs/) | Easy |
 | [0072-edit-distance](https://github.com/TrieuHzang/algorithms/tree/main/0072-edit-distance/) | Medium |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/TrieuHzang/algorithms/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -272,6 +274,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/TrieuHzang/algorithms/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/TrieuHzang/algorithms/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
