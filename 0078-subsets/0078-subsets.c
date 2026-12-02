@@ -22,7 +22,6 @@ void backtrack(int* nums, int numsSize, int index,
         return;
     }
 
-    // Trường hợp 1: Không chọn nums[index]
     backtrack(nums, numsSize, index + 1,
               path, pathSize,
               result, returnSize, columnSizes);
