@@ -8,7 +8,7 @@ void backtrack(int* nums, int numsSize, int index,
                int** result, int* returnSize,
                int* columnSizes) {
 
-    // Đã xét hết các phần tử
+
     if (index == numsSize) {
         result[*returnSize] = malloc(pathSize * sizeof(int));
 
