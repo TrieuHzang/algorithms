@@ -8,7 +8,6 @@ void backtrack(int* nums, int numsSize, int index,
                int** result, int* returnSize,
                int* columnSizes) {
 
-
     if (index == numsSize) {
         result[*returnSize] = malloc(pathSize * sizeof(int));
 
