@@ -23,6 +23,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/TrieuHzang/algorithms/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0136-single-number](https://github.com/TrieuHzang/algorithms/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/TrieuHzang/algorithms/tree/main/0169-majority-element/) | Easy |
+| [0198-house-robber](https://github.com/TrieuHzang/algorithms/tree/main/0198-house-robber/) | Medium |
 | [0216-combination-sum-iii](https://github.com/TrieuHzang/algorithms/tree/main/0216-combination-sum-iii/) | Medium |
 | [0217-contains-duplicate](https://github.com/TrieuHzang/algorithms/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/TrieuHzang/algorithms/tree/main/0268-missing-number/) | Easy |
@@ -195,6 +196,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | [0070-climbing-stairs](https://github.com/TrieuHzang/algorithms/tree/main/0070-climbing-stairs/) | Easy |
 | [0072-edit-distance](https://github.com/TrieuHzang/algorithms/tree/main/0072-edit-distance/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/TrieuHzang/algorithms/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0198-house-robber](https://github.com/TrieuHzang/algorithms/tree/main/0198-house-robber/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
