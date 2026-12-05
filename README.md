@@ -94,6 +94,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | [0067-add-binary](https://github.com/TrieuHzang/algorithms/tree/main/0067-add-binary/) | Easy |
 | [0072-edit-distance](https://github.com/TrieuHzang/algorithms/tree/main/0072-edit-distance/) | Medium |
 | [0125-valid-palindrome](https://github.com/TrieuHzang/algorithms/tree/main/0125-valid-palindrome/) | Easy |
+| [0241-different-ways-to-add-parentheses](https://github.com/TrieuHzang/algorithms/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0242-valid-anagram](https://github.com/TrieuHzang/algorithms/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/TrieuHzang/algorithms/tree/main/0344-reverse-string/) | Easy |
 | [0383-ransom-note](https://github.com/TrieuHzang/algorithms/tree/main/0383-ransom-note/) | Easy |
@@ -120,6 +121,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/TrieuHzang/algorithms/tree/main/0020-valid-parentheses/) | Easy |
+| [0241-different-ways-to-add-parentheses](https://github.com/TrieuHzang/algorithms/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/TrieuHzang/algorithms/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/TrieuHzang/algorithms/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Linked List
@@ -145,6 +147,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | [0067-add-binary](https://github.com/TrieuHzang/algorithms/tree/main/0067-add-binary/) | Easy |
 | [0069-sqrtx](https://github.com/TrieuHzang/algorithms/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/TrieuHzang/algorithms/tree/main/0070-climbing-stairs/) | Easy |
+| [0241-different-ways-to-add-parentheses](https://github.com/TrieuHzang/algorithms/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0268-missing-number](https://github.com/TrieuHzang/algorithms/tree/main/0268-missing-number/) | Easy |
 | [0367-valid-perfect-square](https://github.com/TrieuHzang/algorithms/tree/main/0367-valid-perfect-square/) | Easy |
 | [0539-minimum-time-difference](https://github.com/TrieuHzang/algorithms/tree/main/0539-minimum-time-difference/) | Medium |
@@ -156,6 +159,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | [0024-swap-nodes-in-pairs](https://github.com/TrieuHzang/algorithms/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/TrieuHzang/algorithms/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/TrieuHzang/algorithms/tree/main/0206-reverse-linked-list/) | Easy |
+| [0241-different-ways-to-add-parentheses](https://github.com/TrieuHzang/algorithms/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -197,10 +201,12 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | [0072-edit-distance](https://github.com/TrieuHzang/algorithms/tree/main/0072-edit-distance/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/TrieuHzang/algorithms/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0198-house-robber](https://github.com/TrieuHzang/algorithms/tree/main/0198-house-robber/) | Medium |
+| [0241-different-ways-to-add-parentheses](https://github.com/TrieuHzang/algorithms/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/TrieuHzang/algorithms/tree/main/0070-climbing-stairs/) | Easy |
+| [0241-different-ways-to-add-parentheses](https://github.com/TrieuHzang/algorithms/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
