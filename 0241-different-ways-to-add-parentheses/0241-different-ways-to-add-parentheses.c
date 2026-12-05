@@ -1,7 +1,6 @@
 /**
  * Note: The returned array must be malloced, assume caller calls free().
  */
-
 long long* solve(char* expression, int left, int right,
                  int* size) {
     long long* result = NULL;
@@ -43,7 +42,6 @@ long long* solve(char* expression, int left, int right,
         }
     }
 
-    // Trường hợp cơ sở: biểu thức chỉ chứa số
     if (*size == 0) {
         long long num = 0;
 
