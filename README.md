@@ -323,6 +323,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | [0610-triangle-judgement](https://github.com/TrieuHzang/algorithms/tree/main/0610-triangle-judgement/) | Easy |
 | [0626-exchange-seats](https://github.com/TrieuHzang/algorithms/tree/main/0626-exchange-seats/) | Medium |
 | [1045-customers-who-bought-all-products](https://github.com/TrieuHzang/algorithms/tree/main/1045-customers-who-bought-all-products/) | Medium |
+| [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/TrieuHzang/algorithms/tree/main/1050-actors-and-directors-who-cooperated-at-least-three-times/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/TrieuHzang/algorithms/tree/main/1068-product-sales-analysis-i/) | Easy |
 | [1075-project-employees-i](https://github.com/TrieuHzang/algorithms/tree/main/1075-project-employees-i/) | Easy |
 | [1148-article-views-i](https://github.com/TrieuHzang/algorithms/tree/main/1148-article-views-i/) | Easy |
