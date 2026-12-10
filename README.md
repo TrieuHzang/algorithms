@@ -326,6 +326,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/TrieuHzang/algorithms/tree/main/1050-actors-and-directors-who-cooperated-at-least-three-times/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/TrieuHzang/algorithms/tree/main/1068-product-sales-analysis-i/) | Easy |
 | [1075-project-employees-i](https://github.com/TrieuHzang/algorithms/tree/main/1075-project-employees-i/) | Easy |
+| [1141-user-activity-for-the-past-30-days-i](https://github.com/TrieuHzang/algorithms/tree/main/1141-user-activity-for-the-past-30-days-i/) | Easy |
 | [1148-article-views-i](https://github.com/TrieuHzang/algorithms/tree/main/1148-article-views-i/) | Easy |
 | [1179-reformat-department-table](https://github.com/TrieuHzang/algorithms/tree/main/1179-reformat-department-table/) | Easy |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/TrieuHzang/algorithms/tree/main/1204-last-person-to-fit-in-the-bus/) | Medium |
