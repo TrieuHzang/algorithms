@@ -16,6 +16,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | [0026-remove-duplicates-from-sorted-array](https://github.com/TrieuHzang/algorithms/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/TrieuHzang/algorithms/tree/main/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/TrieuHzang/algorithms/tree/main/0035-search-insert-position/) | Easy |
+| [0049-group-anagrams](https://github.com/TrieuHzang/algorithms/tree/main/0049-group-anagrams/) | Medium |
 | [0066-plus-one](https://github.com/TrieuHzang/algorithms/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/TrieuHzang/algorithms/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/TrieuHzang/algorithms/tree/main/0078-subsets/) | Medium |
@@ -44,6 +45,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | [0012-integer-to-roman](https://github.com/TrieuHzang/algorithms/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/TrieuHzang/algorithms/tree/main/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/TrieuHzang/algorithms/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0049-group-anagrams](https://github.com/TrieuHzang/algorithms/tree/main/0049-group-anagrams/) | Medium |
 | [0169-majority-element](https://github.com/TrieuHzang/algorithms/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/TrieuHzang/algorithms/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/TrieuHzang/algorithms/tree/main/0242-valid-anagram/) | Easy |
@@ -69,6 +71,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/TrieuHzang/algorithms/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/TrieuHzang/algorithms/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/TrieuHzang/algorithms/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/TrieuHzang/algorithms/tree/main/0169-majority-element/) | Easy |
@@ -90,6 +93,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | [0017-letter-combinations-of-a-phone-number](https://github.com/TrieuHzang/algorithms/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/TrieuHzang/algorithms/tree/main/0020-valid-parentheses/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/TrieuHzang/algorithms/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0049-group-anagrams](https://github.com/TrieuHzang/algorithms/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/TrieuHzang/algorithms/tree/main/0058-length-of-last-word/) | Easy |
 | [0067-add-binary](https://github.com/TrieuHzang/algorithms/tree/main/0067-add-binary/) | Easy |
 | [0072-edit-distance](https://github.com/TrieuHzang/algorithms/tree/main/0072-edit-distance/) | Medium |
