@@ -6,6 +6,5 @@ int removeDuplicates(int* nums, int numsSize) {
             k++;
         }
     }
-
     return k;
 }
