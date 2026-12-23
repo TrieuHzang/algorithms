@@ -337,6 +337,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | [1148-article-views-i](https://github.com/TrieuHzang/algorithms/tree/main/1148-article-views-i/) | Easy |
 | [1164-product-price-at-a-given-date](https://github.com/TrieuHzang/algorithms/tree/main/1164-product-price-at-a-given-date/) | Medium |
 | [1179-reformat-department-table](https://github.com/TrieuHzang/algorithms/tree/main/1179-reformat-department-table/) | Easy |
+| [1193-monthly-transactions-i](https://github.com/TrieuHzang/algorithms/tree/main/1193-monthly-transactions-i/) | Medium |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/TrieuHzang/algorithms/tree/main/1204-last-person-to-fit-in-the-bus/) | Medium |
 | [1280-students-and-examinations](https://github.com/TrieuHzang/algorithms/tree/main/1280-students-and-examinations/) | Easy |
 | [1321-restaurant-growth](https://github.com/TrieuHzang/algorithms/tree/main/1321-restaurant-growth/) | Medium |
