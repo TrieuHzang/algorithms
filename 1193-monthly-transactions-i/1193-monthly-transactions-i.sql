@@ -1,6 +1,5 @@
 # Write your MySQL query statement below
 SELECT
-
     DATE_FORMAT(trans_date, '%Y-%m') AS month,
     country,
     COUNT(*) AS trans_count,
