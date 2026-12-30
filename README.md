@@ -17,6 +17,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | [0027-remove-element](https://github.com/TrieuHzang/algorithms/tree/main/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/TrieuHzang/algorithms/tree/main/0035-search-insert-position/) | Easy |
 | [0046-permutations](https://github.com/TrieuHzang/algorithms/tree/main/0046-permutations/) | Medium |
+| [0047-permutations-ii](https://github.com/TrieuHzang/algorithms/tree/main/0047-permutations-ii/) | Medium |
 | [0049-group-anagrams](https://github.com/TrieuHzang/algorithms/tree/main/0049-group-anagrams/) | Medium |
 | [0066-plus-one](https://github.com/TrieuHzang/algorithms/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/TrieuHzang/algorithms/tree/main/0075-sort-colors/) | Medium |
@@ -74,6 +75,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0047-permutations-ii](https://github.com/TrieuHzang/algorithms/tree/main/0047-permutations-ii/) | Medium |
 | [0049-group-anagrams](https://github.com/TrieuHzang/algorithms/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/TrieuHzang/algorithms/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/TrieuHzang/algorithms/tree/main/0088-merge-sorted-array/) | Easy |
@@ -363,6 +365,7 @@ LeetCode solutions in C focused on algorithms, data structures, and problem solv
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/TrieuHzang/algorithms/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0046-permutations](https://github.com/TrieuHzang/algorithms/tree/main/0046-permutations/) | Medium |
+| [0047-permutations-ii](https://github.com/TrieuHzang/algorithms/tree/main/0047-permutations-ii/) | Medium |
 | [0078-subsets](https://github.com/TrieuHzang/algorithms/tree/main/0078-subsets/) | Medium |
 | [0216-combination-sum-iii](https://github.com/TrieuHzang/algorithms/tree/main/0216-combination-sum-iii/) | Medium |
 <!---LeetCode Topics End-->
